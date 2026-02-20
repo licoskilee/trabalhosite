@@ -20,12 +20,12 @@
     <!-- CABEÇALHO DA MINHA PÁGINA  -->
     <header>
       <!-- IMAGEM -->
-      <img src="assets/ifto-logo.png" alt="ifto-logo">
+      <img src="assets/bts.png" alt="bts">
 
       <!-- TÍTULO -->
-      <h1>Esse é meu primeiro projeto WEB</h1>
+      <h1>Esse é meu primeiro projeto WEB e eu amo BTS</h1>
       <!-- PARÁGRAFO DE DESCRIÇÃO -->
-      <p>Me chamo <b><?php echo $estudante; ?></b> aluno do 3° período de <?php echo $curso ?></p>
+      <p>Me chamo <b><?php echo $estudante; ?></b> aluna do 3° período de <?php echo $curso ?></p>
     </header>
 
     <!-- MENU DE NAVEGAÇÃO -->
