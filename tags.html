@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Tags HTML em Lista – Referência Completa</title>
+  <meta name="description" content="Lista completa de tags HTML">
+  <style>
+    h1,
+    h2 {
+      color: #222;
+    }
+
+    ul {
+      background: #fff;
+      padding: 20px;
+      border-radius: 6px;
+    }
+
+    li {
+      margin-bottom: 15px;
+    }
+
+    code {
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    pre {
+      background: #272822;
+      color: #f8f8f2;
+      padding: 10px;
+      border-radius: 6px;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Referência de Tags HTML (em Lista)</h1>
+
+  <h2>1. Estrutura do Documento</h2>
+  <ul>
+    <li>
+      <strong>&lt;!DOCTYPE&gt;</strong> – Define o tipo do documento (HTML5).
+      <pre><code>&lt;!DOCTYPE html&gt;</code></pre>
+    </li>
+
+    <li>
+      <strong>&lt;html&gt;</strong> – Elemento raiz do documento.
+      <pre><code>&lt;html lang="pt-BR"&gt;&lt;/html&gt;</code></pre>
+    </li>
+
+    <li>
+      <strong>&lt;head&gt;</strong> – Contém metadados.
+      <pre><code>&lt;head&gt;...&lt;/head&gt;</code></pre>
+    </li>
+
+    <li>
+      <strong>&lt;body&gt;</strong> – Conteúdo visível da página.
+      <pre><code>&lt;body&gt;...&lt;/body&gt;</code></pre>
+    </li>
+  </ul>
+
+  <h2>2. Metadados</h2>
+  <ul>
+    <li>
+      <strong>&lt;title&gt;</strong> – Título da aba do navegador.
+      <pre><code>&lt;title&gt;Minha Página&lt;/title&gt;</code></pre>
+    </li>
+
+    <li>
+      <strong>&lt;meta&gt;</strong> – Define metadados.
+      <pre><code>&lt;meta charset="UTF-8"&gt;</code></pre>
+    </li>
+
+    <li>
+      <strong>&lt;link&gt;</strong> – Conecta arquivos externos.
+      <pre><code>&lt;link rel="stylesheet" href="style.css"&gt;</code></pre>
+    </li>
+  </ul>
+
+  <h2>3. Conteúdo Semântico</h2>
+  <ul>
+    <li>
+      <strong>&lt;header&gt;</strong> – Cabeçalho da página ou seção.
+      <pre><code>&lt;header&gt;Topo do site&lt;/header&gt;</code></pre>
+    </li>
+
+    <li>
+      <strong>&lt;nav&gt;</strong> – Área de navegação.
+      <pre><code>&lt;nav&gt;
+    &lt;a href="#"&gt;Home&lt;/a&gt;
+&lt;/nav&gt;</code></pre>
+    </li>
+
+    <li>
+      <strong>&lt;main&gt;</strong> – Conteúdo principal.
+      <pre><code>&lt;main&gt;Conteúdo principal&lt;/main&gt;</code></pre>
+    </li>
+
+    <li>
+      <strong>&lt;section&gt;</strong> – Seção temática.
+      <pre><code>&lt;section&gt;
+    &lt;h2&gt;Título&lt;/h2&gt;
+&lt;/section&gt;</code></pre>
+    </li>
+
+    <li>
+      <strong>&lt;article&gt;</strong> – Conteúdo independente.
+      <pre><code>&lt;article&gt;Post do blog&lt;/article&gt;</code></pre>
+    </li>
+
+    <li>
+      <strong>&lt;footer&gt;</strong> – Rodapé.
+      <pre><code>&lt;footer&gt;© 2026&lt;/footer&gt;</code></pre>
+    </li>
+  </ul>
+
+  <h2>4. Texto e Formatação</h2>
+  <ul>
+    <li>
+      <strong>&lt;p&gt;</strong> – Parágrafo.
+      <pre><code>&lt;p&gt;Texto do parágrafo&lt;/p&gt;</code></pre>
+    </li>
+
+    <li>
+      <strong>&lt;h1&gt; a &lt;h6&gt;</strong> – Títulos hierárquicos.
+      <pre><code>&lt;h1&gt;Título principal&lt;/h1&gt;</code></pre>
+    </li>
+
+    <li>
+      <strong>&lt;strong&gt;</strong> – Ênfase forte (semântica).
+      <pre><code>&lt;strong&gt;Importante&lt;/strong&gt;</code></pre>
+    </li>
+
+    <li>
+      <strong>&lt;em&gt;</strong> – Ênfase.
+      <pre><code>&lt;em&gt;Destaque&lt;/em&gt;</code></pre>
+    </li>
+
+    <li>
+      <strong>&lt;code&gt;</strong> – Código inline.
+      <pre><code>&lt;code&gt;console.log()&lt;/code&gt;</code></pre>
+    </li>
+
+    <li>
+      <strong>&lt;pre&gt;</strong> – Texto pré-formatado.
+      <pre><code>&lt;pre&gt;Texto com espaçamento fixo&lt;/pre&gt;</code></pre>
+    </li>
+  </ul>
+
+  <h2>5. Listas</h2>
+  <ul>
+    <li>
+      <strong>&lt;ul&gt;</strong> – Lista não ordenada.
+      <pre><code>&lt;ul&gt;&lt;li&gt;Item&lt;/li&gt;&lt;/ul&gt;</code></pre>
+    </li>
+
+    <li>
+      <strong>&lt;ol&gt;</strong> – Lista ordenada.
+      <pre><code>&lt;ol&gt;&lt;li&gt;Item&lt;/li&gt;&lt;/ol&gt;</code></pre>
+    </li>
+
+    <li>
+      <strong>&lt;li&gt;</strong> – Item da lista.
+      <pre><code>&lt;li&gt;Elemento&lt;/li&gt;</code></pre>
+    </li>
+  </ul>
+
+  <h2>6. Formulários</h2>
+  <ul>
+    <li>
+      <strong>&lt;form&gt;</strong> – Define um formulário.
+      <pre><code>&lt;form action="#" method="post"&gt;&lt;/form&gt;</code></pre>
+    </li>
+
+    <li>
+      <strong>&lt;input&gt;</strong> – Campo de entrada.
+      <pre><code>&lt;input type="text" name="nome"&gt;</code></pre>
+    </li>
+
+    <li>
+      <strong>&lt;textarea&gt;</strong> – Texto longo.
+      <pre><code>&lt;textarea rows="4"&gt;&lt;/textarea&gt;</code></pre>
+    </li>
+
+    <li>
+      <strong>&lt;button&gt;</strong> – Botão.
+      <pre><code>&lt;button type="submit"&gt;Enviar&lt;/button&gt;</code></pre>
+    </li>
+  </ul>
+
+  <h2>7. Mídia</h2>
+  <ul>
+    <li>
+      <strong>&lt;img&gt;</strong> – Imagem.
+      <pre><code>&lt;img src="img.png" alt="Descrição"&gt;</code></pre>
+    </li>
+
+    <li>
+      <strong>&lt;audio&gt;</strong> – Áudio.
+      <pre><code>&lt;audio controls&gt;
+    &lt;source src="audio.mp3"&gt;
+&lt;/audio&gt;</code></pre>
+    </li>
+
+    <li>
+      <strong>&lt;video&gt;</strong> – Vídeo.
+      <pre><code>&lt;video controls width="300"&gt;
+    &lt;source src="video.mp4"&gt;
+&lt;/video&gt;</code></pre>
+    </li>
+  </ul>
+
+
+</body>
+
+</html>
